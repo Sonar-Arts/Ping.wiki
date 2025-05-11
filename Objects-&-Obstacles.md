@@ -4,18 +4,18 @@ Ping currently has a repertoire of objects and obstacles that is ever growing fo
 # Objects
 
 
-- Candle - A meager light source for levels that use lighting. Acts as a killzone for ghosts.
+- **Candle** - A meager light source for levels that use lighting. Acts as a killzone for ghosts.
 
-- Power Up Ball - A green glowing orb that spawns an additional ball when struck with the game ball.
+- **Power Up Ball** - A green glowing orb that spawns an additional ball when struck with the game ball.
 
 
 # Obstacles
 
-- Bumper - A static obstacle that reflects the game ball off of it while maintaining a permanent position.
+- **Bumper** - A static obstacle that reflects the game ball off of it while maintaining a permanent position.
 
-- Ghosts - Beings which seek out all game balls and possess them. Increases the speed of the game ball temporarily while sending them flying in a random direction.
+- **Ghosts** - Beings which seek out all game balls and possess them. Increases the speed of the game ball temporarily while sending them flying in a random direction.
 
-- Manhole Covers - A static object that applies a heavy velocity modifier to the game ball if the ball collides with the obstacle in its active state.
+- **Manhole Covers** - A static object that applies a heavy velocity modifier to the game ball if the ball collides with the obstacle in its active state.
 
 - "Obstacle Wall" (Formerly paddle obstacle) - A non-permanent wall that randomly spawns towards the center portion of any arena. Reflects game balls which collide with it, then teleports to a new position.
 
