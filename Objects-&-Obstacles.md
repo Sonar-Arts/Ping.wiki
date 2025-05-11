@@ -11,7 +11,9 @@ Ping currently has a repertoire of objects and obstacles that is ever growing fo
 # Obstacles
 
 - Bumper - A static obstacle that reflects the game ball off of it while maintaining a permanent position.
+
 - Ghosts - Beings which seek out all game balls and possess them. Increases the speed of the game ball temporarily while sending them flying in a random direction.
+
 - Manhole Covers - A static object that applies a heavy velocity modifier to the game ball if the ball collides with the obstacle in its active state.
 - "Obstacle Wall" (Formerly paddle obstacle) - A non-permanent wall that randomly spawns towards the center portion of any arena. Reflects game balls which collide with it, then teleports to a new position.
 - Pickles the Cat - A cat which currently has two states, sleep and awake. When asleep the Cat does not actively seek out its prey, ghosts. It can only be awoken by a game ball traveling nearby. In its active state, the cat travels to a ghost, capturing them, and then dragging them to the nearest light source, then falling asleep.
