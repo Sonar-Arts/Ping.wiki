@@ -7,3 +7,4 @@
 
 - Roulette / Pinball Test
 - Spooky Test
+- Debug Level
