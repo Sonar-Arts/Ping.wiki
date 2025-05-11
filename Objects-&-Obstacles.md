@@ -25,6 +25,6 @@ Ping currently has a repertoire of objects and obstacles that is ever growing fo
 
 - **Roulette Spinner** - An obstacle that spins the ball when it is collided with. Ball is released after a timer expires, the time on the timer being determined by the segment of the roulette table that was it by the ball. Only one ball can be spun at a time.
 
-- **Tesla Coil** (W.I.P) - Planned to be some sort of object with a reflective radius that doesn't completely stop a ball, but alters its path.
+- **Tesla Coil (W.I.P)** - Planned to be some sort of object with a reflective radius that doesn't completely stop a ball, but alters its path.
 
 - **Tunnel** - Acts as a teleporter for any ball that collides with it, sending the ball to a tunnel linked with the originating tunnel.
